@@ -1,2 +1,3 @@
 # ds-algo-lab
-My personal notes and code implementations while learning data structures.
+
+结合操作系统，多线程，cpu 硬件特性，重新过一遍数据结构。
